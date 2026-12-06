@@ -1,0 +1,28 @@
+THẦN SỐ HỌC - CỖ MÁY KIẾM TIỀN – Thống kê & dự báo tham khảo Vietlott và Xổ số miền Nam
+==========================================================================
+
+CÁCH CHẠY (Windows)
+1. Cần Python 3 (https://www.python.org/downloads/, khi cài tick "Add python.exe to PATH").
+2. Bấm đúp "CHAY APP.bat". Cửa sổ đen hiện lên và trình duyệt tự mở app (http://127.0.0.1:8655).
+   Giữ cửa sổ đen mở trong lúc dùng app; đóng nó là tắt app.
+3. Mỗi lần mở, app tự tải kết quả mới từ 2 nguồn và đối chiếu. Lần đầu tải miền Nam mất khoảng 1–3 phút.
+   Theo dõi ở tab "Nguồn & cập nhật".
+
+Nếu chưa có Python: mở thẳng app.html vẫn xem được Vietlott (dữ liệu đóng gói đã đối chiếu ngày 06/12/2026),
+nhưng không tải được dữ liệu mới và không có miền Nam.
+
+NGUỒN DỮ LIỆU (mỗi loại 2 nguồn độc lập)
+- Vietlott 6/55, 6/45: kho dữ liệu vietvudanh/vietlott-data trên GitHub (thu thập từ vietlott.vn) + ketquadientoan.com
+- Xổ số miền Nam: minhngoc.net.vn + xskt.com.vn
+App so từng kỳ giữa 2 nguồn. Chỉ kỳ khớp hoàn toàn mới được dùng. Có kỳ lệch hoặc không đủ 100 kỳ thì app DỪNG phân tích và báo lý do.
+
+CÁC TAB
+- Báo cáo hôm nay: báo cáo đúng mẫu trong file "y tuong" (nguồn, thống kê, top 10 mạnh/gan, cặp số, phong thủy, 3 bộ số, điểm xác suất, kết luận). Có nút Sao chép.
+- Power 6/55, Mega 6/45: kết quả mới, tạo bộ số, quay số may mắn (như macro Excel), dò bộ số, kiểm chứng chiến lược, lịch sử.
+- Xổ số miền Nam: bảng kết quả theo ngày, dò vé 6 số, thống kê lô tô theo đài.
+- Săn Jackpot nhóm: như sheet 6-45/6-55 (mỗi người chọn số, đếm phiếu, chọn dãy bao, chia tiền).
+- Bộ số đã lưu: tự dò với các kỳ quay sau ngày lưu.
+
+LƯU Ý QUAN TRỌNG
+Xổ số là ngẫu nhiên. Thống kê, Monte Carlo, Bayes hay phong thủy đều KHÔNG làm tăng cơ hội trúng.
+Chính app đã kiểm chứng: các cách chọn số đều cho kết quả ngang mức ngẫu nhiên. Chơi vui, trong khả năng.

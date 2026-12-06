@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thần Số Học - Cỗ Máy Kiếm Tiền</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#b3261e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Thần Số Học">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div style="font-size:30px">🎰</div>
+  <div><h1>Thần Số Học - Cỗ Máy Kiếm Tiền</h1><div class="sub">Thống kê & dự báo tham khảo: Vietlott Power 6/55, Mega 6/45, Xổ số miền Nam</div></div>
+  <div style="margin-left:auto;text-align:right" class="sub" id="dataInfo"></div>
+</header>
+<div class="warn">⚠️ Kết quả quay số là <b>ngẫu nhiên</b>. Mọi "dự báo / gợi ý" trong app là thống kê từ quá khứ và yếu tố phong thủy mang tính văn hóa, <b>không làm tăng cơ hội trúng</b> và không đảm bảo gì cả. Chơi vui, trong khả năng tài chính.</div>
+<nav id="nav">
+  <button data-t="report" class="on">📅 Báo cáo hôm nay</button>
+  <button data-t="p655">Power 6/55</button>
+  <button data-t="m645">Mega 6/45</button>
+  <button data-t="mn">Xổ số miền Nam</button>
+  <button data-t="group">Săn Jackpot nhóm</button>
+  <button data-t="saved">Bộ số đã lưu</button>
+  <button data-t="data">Nguồn & cập nhật</button>
+</nav>
+<main>
+  <section id="tab-report"></section>
+  <section id="tab-vl" class="hidden"></section>
+  <section id="tab-mn" class="hidden"></section>
+  <section id="tab-group" class="hidden"></section>
+  <section id="tab-saved" class="hidden"></section>
+  <section id="tab-data" class="hidden"></section>
+</main>
+<footer>Nguồn dữ liệu: vietvudanh/vietlott-data (thu thập từ vietlott.vn), ketquadientoan.com, minhngoc.net.vn, xskt.com.vn. Luôn đối chiếu kết quả chính thức tại vietlott.vn và công ty xổ số kiến thiết trước khi lĩnh thưởng.</footer>
+<script src="data/embed.js"></script>
+<script src="js/lunar.js"></script>
+<script src="js/analysis.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

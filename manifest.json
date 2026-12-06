@@ -1,0 +1,15 @@
+{
+  "name": "Thần Số Học - Cỗ Máy Kiếm Tiền",
+  "short_name": "Thần Số Học",
+  "description": "Thống kê và dự báo tham khảo Vietlott 6/55, 6/45 và Xổ số miền Nam",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1720",
+  "theme_color": "#b3261e",
+  "lang": "vi",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
